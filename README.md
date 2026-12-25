@@ -31,7 +31,7 @@ app/src/test/ JUnit tests
 
 ## Build
 
-You need JDK 17, the Android SDK with platform 37, and a device or emulator on Android 8.0 (API 26) or later. A recent Android Studio provides these.
+You need JDK 17, the Android SDK with platform 37.2, and a device or emulator on Android 8.0 (API 26) or later. A recent Android Studio provides these.
 
 ```sh
 ./gradlew test            # unit tests
