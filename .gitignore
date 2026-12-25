@@ -1,0 +1,25 @@
+# Build outputs
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+
+# Machine-specific
+local.properties
+
+# Secrets
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
